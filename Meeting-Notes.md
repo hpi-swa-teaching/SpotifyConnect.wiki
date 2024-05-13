@@ -1,0 +1,28 @@
+# Meeting 13.05
+
+## Schätzen
+1. Authentication  $\Rightarrow$ 55
+    - via Credentails 
+    - Benutzeroberfläche nach Spotify Design (typische Farben, grün/dunkel)
+    - kein forgot my passwort
+    - user feedback
+    - sicher/verschlüssel
+    - persistent
+2. Device Selection $\Rightarrow$ 13
+   - Wechsel des Audiausgabegeräts
+   - Wo sollen wir das auswählen? Auswahlmenü als Drop Down
+3. Play/Pause Button $\Rightarrow$ 5
+4. Skip Button $\Rightarrow$ 5
+5. Searchbar $\Rightarrow$ 13
+    - Songs suchen
+    - auf Anzahl beschränken (Top 5 bis 10 oder default)
+    - aus der Suche Song abspielen
+6. Volume Slinder $\Rightarrow$ 8
+
+## Anmerkungen
+- 2 wöchiger Sprint
+- kein Meeting nächste Woche (20.5)
+- alle Sachen die wir jetzt geschätzt haben machen
+- User Stories zu Such Funktion + Acceptance Criteria
+- ReadMe = Wiki übersicht (initiales Einschalten etc., wie was im Hintergrund läuft ins Wiki)
+- Disskusions Timer 
