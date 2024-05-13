@@ -27,3 +27,15 @@
 - ReadMe = Wiki übersicht (initiales Einschalten etc., wie was im Hintergrund läuft ins Wiki)
 - Disskusions Timer 
 - Storyverantwortliche Person schreibt bestenfalls auch Tests
+
+## Feedback
+++ Folien brauchen wir nicht immer, aber positiv
+++ Klare Motivation
+++ Memes
+++ Protokol schreiben
+++ Github Live umsetzten
+
+### Tips
+- Timer
+- Zeichen für Zustimmung Abneigung $\rightarrow$ FSR Zeichen
+- Schreiben wenn wir Fragen haben!
