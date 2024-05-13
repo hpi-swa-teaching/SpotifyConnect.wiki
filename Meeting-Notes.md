@@ -26,3 +26,4 @@
 - User Stories zu Such Funktion + Acceptance Criteria
 - ReadMe = Wiki übersicht (initiales Einschalten etc., wie was im Hintergrund läuft ins Wiki)
 - Disskusions Timer 
+- Storyverantwortliche Person schreibt bestenfalls auch Tests
