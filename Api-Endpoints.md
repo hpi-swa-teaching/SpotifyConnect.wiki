@@ -15,6 +15,7 @@ Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche um einen Api Endpu
 # Example Usage
 - Example für den Endpunkt [https://api.spotify.com/v1/tracks/{id}](https://developer.spotify.com/documentation/web-api/reference/get-track)
 
+Klasse SPOCApiTrack
 ```
 endpoint
         ^ 'v1/tracks/'
@@ -32,3 +33,11 @@ tinkerReponseData: aReponse
 
 ```
 
+```
+dict := Dictionary new.
+dict at: 'trackId' put: '11dFghVXANMlKmJXsNCbNl'.
+apiEndpoint := SPOCApiTrack new.
+apiEndpoint authenticator: authenticator.
+res := apiEndpoint execute: dict.
+Transcript showln: res.
+```
