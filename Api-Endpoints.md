@@ -9,7 +9,7 @@ Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche um einen Api Endpu
 - `executeRequest: request withParams: aParamDictionary`: Hier wird die eigentliche Request mit den Parameterdaten verbastelt und ausgeführt. Siehe Beispiel
   - Hier wird das paramDictionary entsprechend geparsed: In die rawUrl in den Request eingefügt (direkt oder mit '?..=..&..=..') oder als PUT/POST content body.
 - `tinkerReponseData: aContentStream`: Hier wird der Response Content Stream in ein entsprechendes Datenformat transformiert, damit die App die Daten entsprechend nutzen kann. Ebenfalls ist hier Fehlerbehebung wichtig.
-- `executeTest`: Führt einen Mock Execute aus, faked damit den input für tinkerReponseData
+- `executeTest`: Führt einen Mock Execute aus, faked damit den input für tinkerReponseData. Hierfür kann ein beispielhafter json response als string dort abgelegt werden und auf diesem `readStream` ausgeführt werden.
 
 
 
