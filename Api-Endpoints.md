@@ -8,7 +8,8 @@ Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche um einen Api Endpu
 - `endpointMethod`: Für die HTTP Method, also 'GET', 'PUT, 'POST', ...
 - `executeRequest: request withParams: aParamDictionary`: Hier wird die eigentliche Request mit den Parameterdaten verbastelt und ausgeführt. Siehe Beispiel
   - Hier wird das paramDictionary entsprechend geparsed: In die rawUrl in den Request eingefügt (direkt oder mit '?..=..&..=..') oder als PUT/POST content body.
-- `tinkerReponseData: aReponse`: Hier wird der Response in ein entsprechendes Datenformat transformiert, damit die App die Daten entsprechend nutzen kann. Ebenfalls ist hier Fehlerbehebung wichtig.
+- `tinkerReponseData: aContentStream`: Hier wird der Response Content Stream in ein entsprechendes Datenformat transformiert, damit die App die Daten entsprechend nutzen kann. Ebenfalls ist hier Fehlerbehebung wichtig.
+- `executeTest`: Führt einen Mock Execute aus, faked damit den input für tinkerReponseData
 
 
 
@@ -28,8 +29,11 @@ executeRequest: request withParams: aParamDictionary
 	
 	^ self client sendRequest: request
 
-tinkerReponseData: aReponse
-	^ Json readFrom: aReponse content readStream	
+tinkerReponseContent: aContentStream
+	^ Json readFrom: aContentStream
+
+executeTest
+	^ '{"album":{"album_type":"single","artists":[{"external_urls":{"spotify":"https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"},"href":"https://api.spotify.com/v1/artists/6sFIWsNpZYqfjUpaCgueju","id":"6sFIWsNpZYqfjUpaCgueju","name":"Carly Rae Jepsen","type":"artist","uri":"spotify:artist:6sFIWsNpZYqfjUpaCgueju"}],"available_markets":[],"external_urls":{"spotify":"https://open.spotify.com/album/0tGPJ0bkWOUmH7MEOR77qc"},"href":"https://api.spotify.com/v1/albums/0tGPJ0bkWOUmH7MEOR77qc","id":"0tGPJ0bkWOUmH7MEOR77qc","images":[{"url":"https://i.scdn.co/image/ab67616d0000b2737359994525d219f64872d3b1","width":640,"height":640},{"url":"https://i.scdn.co/image/ab67616d00001e027359994525d219f64872d3b1","width":300,"height":300},{"url":"https://i.scdn.co/image/ab67616d000048517359994525d219f64872d3b1","width":64,"height":64}],"name":"Cut To The Feeling","release_date":"2017-05-26","release_date_precision":"day","total_tracks":1,"type":"album","uri":"spotify:album:0tGPJ0bkWOUmH7MEOR77qc"},"artists":[{"external_urls":{"spotify":"https://open.spotify.com/artist/6sFIWsNpZYqfjUpaCgueju"},"href":"https://api.spotify.com/v1/artists/6sFIWsNpZYqfjUpaCgueju","id":"6sFIWsNpZYqfjUpaCgueju","name":"Carly Rae Jepsen","type":"artist","uri":"spotify:artist:6sFIWsNpZYqfjUpaCgueju"}],"available_markets":[],"disc_number":1,"duration_ms":207959,"explicit":false,"external_ids":{"isrc":"USUM71703861"},"external_urls":{"spotify":"https://open.spotify.com/track/11dFghVXANMlKmJXsNCbNl"},"href":"https://api.spotify.com/v1/tracks/11dFghVXANMlKmJXsNCbNl","id":"11dFghVXANMlKmJXsNCbNl","is_local":false,"name":"Cut To The Feeling","popularity":0,"preview_url":null,"track_number":1,"type":"track","uri":"spotify:track:11dFghVXANMlKmJXsNCbNl"}' readStream
 
 ```
 
