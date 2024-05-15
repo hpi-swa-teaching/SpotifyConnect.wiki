@@ -35,7 +35,7 @@ tinkerReponseData: aReponse
 
 ```
 dict := Dictionary new.
-dict at: 'trackId' put: '11dFghVXANMlKmJXsNCbNl'.
+dict at: 'trackId' put: '4PTG3Z6ehGkBFwjybzWkR8'.
 apiEndpoint := SPOCApiTrack new.
 apiEndpoint authenticator: authenticator.
 res := apiEndpoint execute: dict.
