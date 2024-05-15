@@ -1,5 +1,6 @@
-Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche um einen Api Endpunkt geregelt anzusprechen. Um diese abstrakte Klassen für einen konkreten Endpunkt zu verwenden muss eine Subklasse erstellt werden und dann einige methoden geändert werden.
+Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche da ist, um einen Api Endpunkt geregelt anzusprechen. 
 
+- Um diese abstrakte Klassen für einen konkreten Endpunkt zu verwenden muss eine Subklasse erstellt werden und dann einige Methoden geändert werden
 - Man könnte sagen, dass es sich um ein Command Pattern handelt
 
 # Subclass Responsibilities
@@ -8,10 +9,10 @@ Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche um einen Api Endpu
 - `endpointMethod`: Für die HTTP Method, also 'GET', 'PUT, 'POST', ...
 - `executeRequest: request withParams: aParamDictionary`: Hier wird die eigentliche Request mit den Parameterdaten verbastelt und ausgeführt. Siehe Beispiel
   - Hier wird das paramDictionary entsprechend geparsed: In die rawUrl in den Request eingefügt (direkt oder mit '?..=..&..=..') oder als PUT/POST content body.
-- `tinkerReponseData: aContentStream`: Hier wird der Response Content Stream in ein entsprechendes Datenformat transformiert, damit die App die Daten entsprechend nutzen kann. Ebenfalls ist hier Fehlerbehebung wichtig.
-- `executeTest`: Führt einen Mock Execute aus, faked damit den input für tinkerReponseData. Hierfür kann ein beispielhafter json response als string dort abgelegt werden und auf diesem `readStream` ausgeführt werden.
-
-
+  - das paramDictionary soll ein Squeak Dictionary sein, was es für keys erwartet kann natürlich frei gewähl werden in der Methode hier, sollte aber natürlich dokumentiert werden.
+- `tinkerReponseData: aContentStream`: Hier wird der Response Content Stream in ein entsprechendes Datenformat transformiert, damit die App die Daten entsprechend nutzen kann. 
+- `executeTest`: Führt einen Mock Execute aus, die Methode faked den Input für tinkerReponseData. Hierfür kann ein beispielhafter json response als string dort abgelegt werden und auf diesem `readStream` ausgeführt werden.
+  - Wichtig um Tests für seine konkreten Api Endpoints zu schreiben, gerade um tinkerReponseData zu testen.
 
 # Example Usage
 - Example für den Endpunkt [https://api.spotify.com/v1/tracks/{id}](https://developer.spotify.com/documentation/web-api/reference/get-track)
@@ -41,7 +42,7 @@ executeTest
 dict := Dictionary new.
 dict at: 'trackId' put: '4PTG3Z6ehGkBFwjybzWkR8'.
 apiEndpoint := SPOCApiTrack new.
-apiEndpoint authenticator: authenticator.
+apiEndpoint authorizer: authorizer.
 res := apiEndpoint execute: dict.
 Transcript showln: res.
 ```
