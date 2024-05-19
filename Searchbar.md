@@ -1,5 +1,5 @@
 ## How to test the searchbar
-Um die **Searchbar** zu testen, muss ein Transcript geöffnet sein und ein globaler Authorizer angelegt sein. Folgender Code kann beispielhaft im Workspace ausgeführt werden:<br>
+Um die **Searchbar** zu testen, muss ein Transcript geöffnet sein und ein globaler [Authorizer](https://github.com/hpi-swa-teaching/SpotifyConnect/wiki/Authorizer) angelegt sein. Folgender Code kann beispielhaft im Workspace ausgeführt werden:
 ```auth := SPOCAuthorizer new.
 url := auth startAuthorization.
 accessToken := auth accessToken. 
