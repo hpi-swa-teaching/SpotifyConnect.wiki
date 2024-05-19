@@ -1,0 +1,9 @@
+## How to test the searchbar
+Um die **Searchbar** zu testen, muss ein Transcript geöffnet sein und ein globaler Authorizer angelegt sein. Folgender Code kann beispielhaft im Workspace ausgeführt werden:<br>
+```auth := SPOCAuthorizer new.
+url := auth startAuthorization.
+accessToken := auth accessToken. 
+Smalltalk at: #auth put: auth.
+morph := SPOCSearchbar new
+```
+In der Searchbar kann ein beliebiger Suchtext (Songname, Songtext, Artist, Album, ...) eingegeben werden und die Eingabe wird mit Enter bestätigt. Dann erscheinen im Transcript acht Suchergebnisse in Form von Songs.
