@@ -7,7 +7,7 @@
 auth := SPOCAuthorizer new.
 "On first execution you get asked about the client secret and id"
 url := auth startAuthorization. 
-"Copy this url to your browser and log in with your account. You should be redirected to a blank page showing sucess"
+"Copy this url to your browser. Make sure to copy it without quotation marks. Then log in with your account. You should be redirected to a blank page showing sucess"
 
 "Now you can use the access token with"
 accessToken := auth accessToken.
