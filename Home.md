@@ -16,7 +16,7 @@ MCHttpRepository
   user: ''
   password: ''
 ```
-Tools -> Monticello Browser -> +Repository -> HTTP -> Code kopieren -> Neues Repository auswählen -> Load -> Version 'ExternalWebBrowser-mtf.114' wählen -> Load -> Image Neustarten
+Tools -> Monticello Browser -> +Repository -> HTTP -> Code kopieren (siehe oben) -> Neues Repository auswählen -> Load -> Version 'ExternalWebBrowser-mtf.114' wählen -> Load -> Image Neustarten
 
 # Dev-Dependencies
 ```
