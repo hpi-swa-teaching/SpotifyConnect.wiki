@@ -1,25 +1,28 @@
-# Playback State
+## Playback State
 - Api Endpoint: SPOCApiPlaybackState
 - erwartet: Device ID
 - wird in SPOC Player aufgerufen in `isPlaying`(Rückgabewert ist ein Bool der angibt ob gerade pausiert ist oder nicht)
 - `isPlaying` wird von `switchPlaybackState` aufgerufen und jenachdem welchen bool `isPlaying` zurückgibt wird Musik wieder abgespielt oder pausiert
-# Play
+
+## Play
 - Api Endpoint: SPOCApiPlay
 - erwartet: Device ID
 - call wird durch PUT realisiert also muss Länge von Data bei der Response mitgesendet werden (`request headerAt: 'Content-Length' put: 0.`)
 - wird von SPOCPlayer durch switchPlaybackState aufgerufen
 
-# Pause
+## Pause
 - Api Endpoint: SPOCApiPause
 - erwartet: Device ID
 - call wird durch PUT realisiert also muss Länge von Data bei der Response mitgesendet werden (`request headerAt: 'Content-Length' put: 0.`)
 - wird von SPOCPlayer durch switchPlaybackState aufgerufen
 
-# Skip
+## Skip
 - Api Endpoint: SPOCApiNext
 - erwartet: Device ID
 - call wird durch POST realisiert also muss Länge von Data bei der Response mitgesendet werden (`request headerAt: 'Content-Length' put: 0.`)
 - wird von SPOCPlayer durch skipToNext aufgerufen
 
-# Volume
-- Api Endpoint: 
+## Volume
+- Api Endpoint: SPOCApiVolume
+- erwartet: volume_percent und Device Id
+- call durch PUT realisiert also muss Länge von Data bei der Response mitgesendet werden (`request headerAt: 'Content-Length' put: 0.`)
