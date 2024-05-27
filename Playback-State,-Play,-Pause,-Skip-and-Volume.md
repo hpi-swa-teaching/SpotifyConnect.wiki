@@ -4,6 +4,14 @@
 - wird in SPOC Player aufgerufen in `isPlaying`(Rückgabewert ist ein Bool der angibt ob gerade pausiert ist oder nicht)
 - `isPlaying` wird von `switchPlaybackState` aufgerufen und jenachdem welchen bool `isPlaying` zurückgibt wird Musik wieder abgespielt oder pausiert
 
+Bsp. Anfrage
+```
+request rawUrl: (request rawUrl, '?device_id=',(aParamDictionary at: #device_id)).
+	Transcript showln: request.
+	request headerAt: 'Content-Length' put: 0.
+	^ self client sendRequest: request
+```
+
 ## Play
 - Api Endpoint: SPOCApiPlay
 - erwartet: Device ID
