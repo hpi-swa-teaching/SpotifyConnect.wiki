@@ -9,13 +9,12 @@ icon iconAsset:  'assets/play.png'.
 
 # BoxedText
 - Hat Potential für ein Button, wenn man ihn mit SPOCClickable dekoriert
+
 ![image](https://github.com/hpi-swa-teaching/SpotifyConnect/assets/24360071/d5b699cd-5ba8-4cff-9d4b-3220f0bc2477)
 ```
 text := SPOCBoxedText new.
 text content: 'Spotify'.
 ```
-text := SPOCBoxedText new.
-text content: 'Spotify'.
 # Clickable
 - Um einen anderen Morph clickable zu machen kann der Decorater SPOCClickable verwendet werden
 ```
