@@ -13,7 +13,7 @@ icon iconAsset:  'assets/play.png'.
 ![image](https://github.com/hpi-swa-teaching/SpotifyConnect/assets/24360071/d5b699cd-5ba8-4cff-9d4b-3220f0bc2477)
 ```
 text := SPOCBoxedText new.
-text content: 'Spotify'.
+text contents: 'Spotify'.
 ```
 # Clickable
 - Um einen anderen Morph clickable zu machen kann der Decorater SPOCClickable verwendet werden
@@ -23,3 +23,4 @@ icon iconAsset:  'assets/play.png'.
 clickIcon := SPOCClickable newUsing: icon onClick: [:evnt | icon explore].
 clickIcon openInWorld.
 ```
+- Der onClick: kann durch den setter auch noch verändert werden
