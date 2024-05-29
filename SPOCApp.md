@@ -1,0 +1,1 @@
+- ist eine Unterklasse von Model und baut durch den Tool-Builder ein System-Window mit dessen Komponenten
