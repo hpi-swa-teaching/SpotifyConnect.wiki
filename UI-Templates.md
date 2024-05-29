@@ -1,4 +1,15 @@
-Generic UI Templates to build the interactive UI fast
+# SPOCUIComponent
+- Abstrakte Klasse für alle UI Components in der App
+- Stellt ein Interface für die App und den Authorizer bereit
+
+```
+app := SPOCApp open.
+m := SPOCConcreteUIComponent new.
+m app: app.
+
+"Jetzt kann man in der Instanz von m auf die app und den authorizer zugreifen"
+m app auth accessToken.
+```
 
 # Icon
 ![image](https://github.com/hpi-swa-teaching/SpotifyConnect/assets/24360071/a577d59e-88c5-4907-95c6-aa5a2118f77c)
