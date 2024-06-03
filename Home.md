@@ -9,7 +9,6 @@ Metacello new
 ```
 
 ## ExternalWebBrowser 
-![http://www.squeaksource.com/@7-eJgvTOeyYovTSM/B1s5wNGT](http://www.squeaksource.com/@7-eJgvTOeyYovTSM/B1s5wNGT)
 ```
 MCHttpRepository
   location: 'http://www.squeaksource.com/ExternalWebBrowser'
