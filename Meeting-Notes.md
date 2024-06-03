@@ -107,4 +107,7 @@
 - Knowlege Transfer Sessions => Busfactor großhalten
 - switch zu Planning Poker gut
 - gut und selbstständiges Arbeiten 
--
+
+## Learning
+- mitschreiben wie viel Zeit was verbraucht (im Board)
+- In Progress Spalte sollte leer sein, darin befinden sich gerade die priorisierten User Stories
