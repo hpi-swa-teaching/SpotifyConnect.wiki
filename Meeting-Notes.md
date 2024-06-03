@@ -59,3 +59,46 @@
 ## Devices
 - List Devices Done
 - PUT Request not functional
+
+# Meeting 3.6
+## Live Demo (aus Endnutzersicht)
+- Einloggen war ok
+- Suche funktioniert
+- Play funktioniert
+- Pause funktioniert
+- Progress ist ok, Suche + Darstellung ist abgenommen
+- Mock-up Design durchgegangen und gutes Layout 
+- Song History Funktionalität
+- Volume Slider Funktionalität steht
+- Device Selection Funktionalität steht
+
+## Schätzen
+**für die kommende Woche:** 
+- Refactoring 
+- UI 
+- Bugfixes
+- Read Me => Schritt für Schritt Guide
+
+**Schätzen**
+- Device Selection: 13
+- Read Me schreiben: 3
+- Song History: 5
+- Result List: 21
+- Refactroring Authorizer: 13
+- Refactoring Searchbar: 5
+- Default Style: 2
+- Volume Slider: 13
+- Null Object: 13
+- Artist Page: später
+- Controll Shortcuts: später
+- Search with filter: später
+- Test Resources in Tests: 5
+ 
+## Prio
+1. Play/Pause/concrete
+2. Skip
+3. Write ReadMe
+4. Result List
+5. Test Resources
+6. Seachrbar Refactoring
+7. Authorizer Refactoring
