@@ -111,6 +111,8 @@
 ## Learning
 - mitschreiben wie viel Zeit was verbraucht (im Board)
 - In Progress Spalte sollte leer sein, darin befinden sich gerade die priorisierten User Stories
+- Absprachen unter der Wochen nur digital (besser aber noch nicht optimal)
 
 Digitale Demo:
 + Live Feedback besser
+
