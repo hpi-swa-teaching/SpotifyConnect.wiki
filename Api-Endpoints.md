@@ -3,6 +3,12 @@ Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche da ist, um einen A
 - Um diese abstrakte Klassen für einen konkreten Endpunkt zu verwenden muss eine Subklasse erstellt werden und dann einige Methoden geändert werden
 - Man könnte sagen, dass es sich um ein Command Pattern handelt
 
+# Requests
+Ein ApiEndpunkt kann mit gesetztem Authorizer mittels `execute: aParamDictionary` verwendet werden.
+- Falls der Response-Code 200 dann wird das Ergebnis von `tinkerResponseData` zurückgegeben.
+- Falls der Response-Code 401 ist wird einmalig versucht den Access Token zu refreshen und die Requests wird erneut gestellt
+- Falls ein anderer Response Code kommt oder ein anderer Fehler aufgetreten ist wird eine Instanz der Klasse `SPOCApiEndpointResult` zurückgegeben mit Informationen über die Response oder ein entsprechener Error
+
 # Subclass Responsibilities
 
 - `endpoint`: Für die Identifizierung des Endpoints, also der Link. Bei dem Endpunkt [https://api.spotify.com/v1/tracks/{id}](https://developer.spotify.com/documentation/web-api/reference/get-track) soll 'v1/tracks/' zurückgegeben werden
