@@ -111,3 +111,6 @@
 ## Learning
 - mitschreiben wie viel Zeit was verbraucht (im Board)
 - In Progress Spalte sollte leer sein, darin befinden sich gerade die priorisierten User Stories
+
+Digitale Demo:
++ Live Feedback besser
