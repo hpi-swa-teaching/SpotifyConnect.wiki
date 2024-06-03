@@ -102,3 +102,9 @@
 5. Test Resources
 6. Seachrbar Refactoring
 7. Authorizer Refactoring
+
+## Feedback
+- Knowlege Transfer Sessions => Busfactor großhalten
+- switch zu Planning Poker gut
+- gut und selbstständiges Arbeiten 
+-
