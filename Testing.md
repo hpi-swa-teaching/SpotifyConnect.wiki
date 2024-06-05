@@ -18,7 +18,7 @@ Wir testen auf unterschiedliche Weisen.
 - Eher weniger für Unit-Tests sondern für System-Tests
 - Hierfür eine Subclass von `SPOCTestCaseWithAuth` anlegen.
 - Ein fertiger Authrizer kann über `self auth` verwendet werden.
-- Falls ein ApiEndpoint getestet wird diesen mit ``SPOCTestApi<...>` benennen (z.B. `SPOCTestApiTrack`)
+- Falls ein ApiEndpoint getestet wird diesen mit `SPOCTestApi<...>` benennen (z.B. `SPOCTestApiTrack`)
 - In dieser Klasse gibt es dann wahrscheinlich eine `testApi<...>Execute` Methode (z.B. `testApiTrack`)
 - So könnte eine  `setUp` aussehen, falls ein ApiEndpoint getestet wird
 ```
