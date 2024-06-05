@@ -16,5 +16,5 @@ accessToken := auth accessToken.
 # Success Callbacks
 - Falls sich der Nutzer erfolgreich angemeldet und der accesssToken vorliegt werden alle vorher registrierten callbacks getriggert
 ```
-auth registerSuccessCallback: [Transcript showln: 'User is not authorized'].
+auth registerSuccessCallback: [Transcript showln: 'User is now authorized'].
 ```
