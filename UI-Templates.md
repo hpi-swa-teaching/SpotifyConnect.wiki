@@ -48,9 +48,12 @@ slider outerBarColor: Color gray;
 slider nobColor: Color white;
 
 ```
+- Die Height kann man (noch) nicht zur Laufzeit einstellen. Das ist aktuell nur bei Initialisierung über eine Klassenvariable geregelt.
 Normaler Zustand
+
 ![image](https://github.com/hpi-swa-teaching/SpotifyConnect/assets/24360071/0c627fc9-539a-4ba9-bb4d-37d76af307b6)
 
 Hover Zustand
+
 ![image](https://github.com/hpi-swa-teaching/SpotifyConnect/assets/24360071/2991a119-6299-4243-a248-d0604337e9cc)
 
