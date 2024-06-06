@@ -35,3 +35,16 @@ clickIcon := SPOCClickable newUsing: icon onClick: [:evnt | icon explore].
 clickIcon openInWorld.
 ```
 - Der onClick: kann durch den setter auch noch verändert werden
+
+# Slider
+```
+slider := SPOCSlider new.
+slider onValueChanged: [:aValue | Transcript showln: aValue]. #gibt Werte zw. 0 und 100
+# settings, opt.
+slider length: 300
+slider innerBarColor: Color white;
+slider innerBarHoverColor: Color green;
+slider outerBarColor: Color gray;
+slider nobColor: Color white;
+
+```
