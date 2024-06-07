@@ -14,4 +14,4 @@
 * Innerhalb der `SPOCResultList` in `updateItems` wird um ein `SPOCResultListItem` ein `SPOCClickable` gewrapped, damit eine Kachel beim Anklicken einen Song abspielt.
 
 # SPOCScrollablePanel
-* Wird benutzt um einzelne #SPOCClickables mit Wrappee `SPOCResultListItem` anzuzeigen.
+* Wird benutzt um einzelne `SPOCClickables` mit Wrappee `SPOCResultListItem` anzuzeigen.
