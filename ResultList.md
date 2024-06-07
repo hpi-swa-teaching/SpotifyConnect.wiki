@@ -10,7 +10,7 @@
 
 # SPOCResultListItem
 * Ein `SPOCResultListItem' ist eine graphische Repräsentation einer Instanz einer Unterklasse von `SPOCDataModel`.
-* Es enthält einen `background`, `primaryText` als `SPOCBoldText`, `secondaryText` und ggf. einen `tertiaryText` als `SPOCPlainText`.
+* Es enthält einen `background`, `primaryText` als `SPOCBoldText`, `secondaryText` und ggf. einen `tertiaryText` als `SPOCText`.
 * Innerhalb der `SPOCResultList` in `updateItems` wird um ein `SPOCResultListItem` ein `SPOCClickable` gewrapped, damit eine Kachel beim Anklicken einen Song abspielt.
 
 # SPOCScrollablePanel
