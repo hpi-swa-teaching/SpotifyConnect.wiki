@@ -11,5 +11,3 @@ comp openInWorld.
 ```
 
 Zum testen den Code oben ausführen.
-
-## GEFAHR: Aktuell nicht testen wegen Image abschmieren
