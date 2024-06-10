@@ -116,3 +116,33 @@
 Digitale Demo:
 + Live Feedback besser
 
+# Meeting 10.6
+
+## Sprint Results - MVP Demo
+- available Device => grüne Schrift für aktives Gerät; anschaulicher; Devices und Icon für den Button
+- Rest funktioniert
+- Test Coverage ist erwünscht
+- Kunde ist happy
+- Volume Slider fixen
+
+## Sprint
+- 1 Woche
+- Stundenschätzung 24h Budget
+- genauer Zeit tracken
+
+## Schätzen
+- Refactoring (Alignment, API Endpoints erweitern etc.)
+- Layout Integration 2h
+- Refactor ApiEndpoint 0,5h
+- Refactor ApiEndpoint Player 3h
+- Refactor Update PlaybackState 2h
+- Volume Slider 0,5h
+- Song playing with context 3h
+- Searchbar erweitern 3h
+- Playlist/Album anzeigen 2h
+- Vortrag 8h
+
+
+## Prios
+- Refactoring
+- alles andere was geschätzt wurde
