@@ -146,3 +146,9 @@ Digitale Demo:
 ## Prios
 - Refactoring
 - alles andere was geschätzt wurde
+
+## Feedback
+- consistency in language
+- add user story details (acceptance criteria)
+- issues per bug
+- moderation in meetings mixed
