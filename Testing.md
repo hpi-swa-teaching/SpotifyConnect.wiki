@@ -25,3 +25,4 @@ Wir testen auf unterschiedliche Weisen.
 setUp
      apiEndpoint := SPOCApiTrack new authorizer: self auth; yourself
 ```
+- device muss active sein, damit tests passen, die getPlaybackState nutzen
