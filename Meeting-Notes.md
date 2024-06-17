@@ -152,3 +152,34 @@ Digitale Demo:
 - add user story details (acceptance criteria)
 - issues per bug
 - moderation in meetings mixed
+
+# Meeting 17.6 
+
+## Sprint Results/Retro
+- playlist/album playing => updating bugges sometimes; customer happy
+- Devices feature functioning consistantly 
+- Volume slider 
+- websocket for active polling is not possible
+- refactoring done at different parts in the project
+- tests
+
+## estimation
+- done outside the meeting
+
+## Project presentation slide review
+- architecture fine
+- hidden slide prepared for awnsering questions
+- second slides for zooming in 
+- other slides look good (more is better, some may be hidden)
+- Tests into TTD an not architecture
+- other name for third test category 
+- different diagram for "Ausgangsbedingungen" (bad marks at the bottom)
+- goog timeline ("zeitlicher Ablauf")
+- good gant diagram of developement progress
+- development progress: modifiy volume slider bar (different starting point for skip, play/pause etc.; and sprints with different time lengths not shown)
+- good open user story slides 
+- more numbers, data points (how many closed issues? etc.)
+- good practices 
+- test slides (higher coverage!; more slides e.g. slides from TDDD, how did our process looked like, how many storypoints did we loose for testing)
+- new slides for how did we communicate in the team, how did we solve problems
+- 
