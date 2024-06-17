@@ -184,3 +184,8 @@ Digitale Demo:
 - new slides for how did we communicate in the team, how did we solve problems
 - how did we meassure pair programming (how did it integrate into our workflow)
 - backup slides for some of the other practices; delete some from the slides 
+
+## Retro
+- in two weeks
+- no meeting next week
+- Generalprobe: next week in the meeting slot
