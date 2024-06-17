@@ -26,6 +26,6 @@ setUp
      apiEndpoint := SPOCApiTrack new authorizer: self auth; yourself
 ```
 - beim Ausführen der Tests muss darauf geachtet werden, dass sie überhaupt die Möglichkeit haben, zu passen:
-> device muss active sein, damit tests passen, die getPlaybackState nutzen
-> für next und previous muss es eine queue (playlist/album) geben, bei der es einen vorherigen und nächten track gibt
+* device muss active sein, damit tests passen, die getPlaybackState nutzen
+* für next und previous muss es eine queue (playlist/album) geben, bei der es einen vorherigen und nächten track gibt
 
