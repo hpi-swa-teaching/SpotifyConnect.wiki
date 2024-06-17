@@ -182,4 +182,5 @@ Digitale Demo:
 - good practices 
 - test slides (higher coverage!; more slides e.g. slides from TDDD, how did our process looked like, how many storypoints did we loose for testing)
 - new slides for how did we communicate in the team, how did we solve problems
-- 
+- how did we meassure pair programming (how did it integrate into our workflow)
+- backup slides for some of the other practices; delete some from the slides 
