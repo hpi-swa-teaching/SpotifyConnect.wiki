@@ -1,4 +1,6 @@
 Wir testen auf unterschiedliche Weisen.
+- Einige Tests setzten ein aktives Spotify Device voraus
+- Es wird eine korrekte clientId und ein clientSecret erwartet
 
 # Einfache Tests
 - `Package: SpotifyConnect-Tests`
