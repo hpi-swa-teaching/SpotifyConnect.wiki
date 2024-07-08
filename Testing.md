@@ -23,11 +23,11 @@ Wir testen auf unterschiedliche Weisen.
 - Falls ein ApiEndpoint getestet wird diesen mit `SPOCTestApi<...>` benennen (z.B. `SPOCTestApiTrack`)
 - In dieser Klasse gibt es dann wahrscheinlich eine `testApi<...>Execute` Methode (z.B. `testApiTrack`)
 - So könnte eine  `setUp` aussehen, falls ein ApiEndpoint getestet wird
-```
+```smalltalk
 setUp
      apiEndpoint := SPOCApiTrack new authorizer: self auth; yourself
 ```
 - beim Ausführen der Tests muss darauf geachtet werden, dass sie überhaupt die Möglichkeit haben, zu passen:
-  - device muss active sein, damit tests passen, die getPlaybackState nutzen
-  - für next und previous muss es eine queue (playlist/album) geben, bei der es einen vorherigen und nächten track gibt
+  - ein device muss aktive sein, damit alle Tests passen, die getPlaybackState nutzen
+  - für next und previous muss es eine Queue (Playlist/Album) geben, bei der es einen vorherigen und nächsten track gibt
 
