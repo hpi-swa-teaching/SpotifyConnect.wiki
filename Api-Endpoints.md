@@ -1,4 +1,4 @@
-Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse welche da ist, um einen Api Endpunkt geregelt anzusprechen. 
+Die Klasse `SPOCApiEndpoint` ist eine abstrakte Klasse, um einen Api Endpunkt geregelt anzusprechen. 
 
 - Um diese abstrakte Klassen für einen konkreten Endpunkt zu verwenden muss eine Subklasse erstellt werden und dann einige Methoden überschrieben werden
 - Man könnte sagen, dass es sich um ein Command Pattern handelt
@@ -13,13 +13,13 @@ Ein ApiEndpunkt kann mit gesetztem Authorizer mittels `execute: aParamDictionary
 
 - `endpoint`: Für die Identifizierung des Endpoints, also der Link. Bei dem Endpunkt [https://api.spotify.com/v1/tracks/{id}](https://developer.spotify.com/documentation/web-api/reference/get-track) soll 'v1/tracks/' zurückgegeben werden
 - `endpointMethod`: Für die HTTP Method, also 'GET', 'PUT, 'POST', ...
-- `executeRequest: request withParams: aParamDictionary`: Hier wird die eigentliche Request mit den Parameterdaten verbastelt und ausgeführt. Siehe Beispiel
-  - Hier wird das paramDictionary entsprechend geparsed: In die rawUrl in den Request eingefügt (direkt oder mit '?..=..&..=..') oder als PUT/POST content body.
-  - das paramDictionary soll ein Squeak Dictionary sein, was es für keys erwartet kann natürlich frei gewähl werden in der Methode hier, sollte aber natürlich dokumentiert werden.
-- `tinkerReponseData: aContentStream`: Hier wird der Response Content Stream in ein entsprechendes Datenformat transformiert, damit die App die Daten entsprechend nutzen kann. 
-- `executeTest`: Führt einen Mock Execute aus, die Methode faked den Input für tinkerReponseData. Hierfür kann ein beispielhafter json response als string dort abgelegt werden und auf diesem `readStream` ausgeführt werden. Weiterhin ist es Sinnvoll diese Mock-Daten in Assets auszulagern.
+- `executeRequest: request withParams: aParamDictionary`: Hier wird die eigentliche Request mit den Parameterdaten ausgeführt. Siehe Beispiel.
+  - Es wird das paramDictionary entsprechend geparsed: In die rawUrl in den Request eingefügt (direkt oder mit '?..=..&..=..') oder als PUT/POST content body.
+  - das paramDictionary soll ein Squeak Dictionary sein, was es für keys erwartet kann frei gewählt werden in der Methode hier. Das sollte dokumentiert werden.
+- `tinkerReponseData: aContentStream`: Hier wird der Response Content Stream in ein Datenformat transformiert, in welchem die App die Daten nutzen kann. 
+- `executeTest`: Führt einen Mock Execute aus, die Methode lädt den Input für tinkerReponseData aus einem Asset was entsprechend angelegt werden muss. Hierfür kann ein beispielhafter json response als Plaintext in eine Datei geschrieben werden.
   - Wichtig um Tests für seine konkreten Api Endpoints zu schreiben, gerade um tinkerReponseData zu testen.
-- Die konkrete Klassen kann weiterhin spezifische Methonden implementieren, welche dann selbst die `execute: ` nutzt. 
+- Die konkrete Klasse kann weiterhin spezifische Methoden implementieren, welche dann selbst die `execute: ` nutzt. 
 
 # Example Usage
 - Example für den Endpunkt [https://api.spotify.com/v1/tracks/{id}](https://developer.spotify.com/documentation/web-api/reference/get-track)
