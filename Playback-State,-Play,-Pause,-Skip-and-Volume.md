@@ -3,10 +3,10 @@
 - erwartet: Device ID
 - wird in SPOC Player aufgerufen in `isPlaying`(Rückgabewert ist ein Bool der angibt ob gerade pausiert ist oder nicht)
 - `isPlaying` wird von `switchPlaybackState` aufgerufen und jenachdem welchen bool `isPlaying` zurückgibt wird Musik wieder abgespielt oder pausiert
-- bei funktionierender Anfrage wird der Code 204 mitgesendet und eine leere response
+- bei funktionierender Anfrage wird der Code 204 gesendet und eine leere response
 
 Bsp. Anfrage
-```
+```smalltalk
 request rawUrl: (request rawUrl, '?device_id=',(aParamDictionary at: #device_id)).
 	Transcript showln: request.
 	request headerAt: 'Content-Length' put: 0.
