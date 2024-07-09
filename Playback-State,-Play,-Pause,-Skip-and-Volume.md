@@ -22,16 +22,19 @@ Folgende Play Funktionen liegen vor:
 **play on:**
 - erwartet: DeviceID
 - Verhalten: spielt den aktuellen Song ab
+
 **playTrack: on:**
 - erwartet: erst die TrackID, dann die Device ID
 - Verhalten: spielt den aktuellen Song ab auf einem konkreten Gerät
 - call wird durch PUT realisiert also muss Länge von Data bei der Response mitgesendet werden (`request headerAt: 'Content-Length' put: 0.`)
 - wird von SPOCPlayer durch switchPlaybackState aufgerufen, bei einem Klick auf den Button
 - bei funktionierender Anfrage wird der Code 204 mitgesendet und eine leere response
+
 **playTrack: withAlbum: on:**
 - erwartet: erst die TrackId, dann die AlbumId und dann die GerätID
 - Verhalten: spielt einen speziellen Track aus dem Context eines Albums auf einem speziellen Gerät ab
 - hier kümmert sich die Funktionen `buildContextAlbum` um das Bauen des richtigen Strings für die context_uri 
+
 **playTrack: withPlaylist: on:**
 - erwartet: erst die TrackID, dann die PlaylistID und dann die GerätID
 - Verhalten: spielt einen speziellen Track aus dem Context einer Playlist ab
